@@ -1,0 +1,30 @@
+name: Release asset manifest example
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Inventory synthetic release files
+        id: manifest
+        uses: ./
+        with:
+          files: |
+            fixtures/zeta bundle.txt
+            fixtures/nested folder/alpha notes.txt
+            fixtures/empty.dat
+      - name: Show the manifest in the job summary
+        shell: bash
+        env:
+          MANIFEST_MD: ${{ steps.manifest.outputs.markdown_path }}
+          MANIFEST_JSON: ${{ steps.manifest.outputs.json_path }}
+        run: |
+          test -s "$MANIFEST_JSON"
+          cat "$MANIFEST_MD" >> "$GITHUB_STEP_SUMMARY"

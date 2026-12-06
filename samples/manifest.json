@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "fixtures/empty.dat",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "fixtures/nested folder/alpha notes.txt",
+      "bytes": 25,
+      "sha256": "f3b898a137f12b1783117e7760a6f75cb91267ce61de864fa1eeb4960a379934"
+    },
+    {
+      "path": "fixtures/zeta bundle.txt",
+      "bytes": 27,
+      "sha256": "1476c71d8b7f641c0fe52a4e50f5955ec2ccf71012403c43b2433450e2cc693c"
+    }
+  ]
+}

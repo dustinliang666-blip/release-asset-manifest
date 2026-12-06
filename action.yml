@@ -1,0 +1,17 @@
+name: Release Asset Manifest
+description: Generate a Markdown and JSON inventory of release files with byte counts and SHA-256 digests.
+branding:
+  icon: list
+  color: blue
+inputs:
+  files:
+    description: Newline-delimited workspace-relative paths to the release files.
+    required: true
+outputs:
+  markdown_path:
+    description: Workspace-relative path to the generated Markdown manifest.
+  json_path:
+    description: Workspace-relative path to the generated JSON manifest.
+runs:
+  using: node24
+  main: index.cjs

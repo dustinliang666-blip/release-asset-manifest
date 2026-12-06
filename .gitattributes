@@ -1,0 +1,3 @@
+/fixtures/**/*.txt text eol=lf
+/samples/*.md text eol=lf
+/samples/*.json text eol=lf
