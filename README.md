@@ -36,3 +36,7 @@ Get-Content -LiteralPath $env:GITHUB_OUTPUT
 ```
 
 `node --test smoke.cjs` verifies the generated files against the samples, sizes and digests against direct reads of the synthetic files, and failure behavior on invalid paths and outside links.
+
+## Browser release review
+
+For hands-on checks of signup, download, or other key browser flows, see the [fixed-scope release review](https://dustinliang666-blip.github.io/glowfen-post/portfolio/release-review/). The example report shows how file digests fit into a wider release check.
